@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="Learn about CSS (Cascading Style Sheets), the language used to style and design modern websites."/>
+  <meta name="keywords" content="CSS, Cascading Style Sheets, Styling, Web Design, Web Development, Responsive Design">
+  <meta name="author" content="Rhythm Thapa">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="shortcut icon" href="assets/images/favicon.PNG" type="image/x-icon">
+  <title>CSS - Portfolio</title>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f9fafc;
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(45deg, #1e3c72, #2a5298);
+    }
+    .nav-link { color: #fff !important; }
+    .nav-link.active { font-weight: bold; }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #fff;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero-section h1 { font-size: 3rem; font-weight: 700; }
+
+    /* Content Boxes */
+    .content-box {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      padding: 30px;
+      margin-bottom: 40px;
+    }
+
+    /* Footer */
+    footer {
+      background: #1e1e2f;
+      color: #ddd;
+      padding-top: 30px;
+    }
+    footer a { color: #ffd369; text-decoration: none; }
+    footer a:hover { color: #fff; }
+
+    /* Scroll to top */
+    .top-move {
+      position: fixed;
+      right: 20px;
+      bottom: 40px;
+      background: linear-gradient(45deg, #ff5f6d, #ffc371);
+      padding: 10px;
+      border-radius: 50%;
+      z-index: 100;
+    }
+    .top-move a { color: white; font-size: 1.8rem; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+  <div class="container-fluid">
+    <a class="navbar-brand fs-4 fw-bold" href="#">
+      <img src="assets/images/logo.PNG" alt="" width="60" class="rounded-3 me-2">Portfolio
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link active" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="js.html">Javascript</a></li>
+        <li class="nav-item"><a class="nav-link" href="bs.html">Bootstrap</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero-section" style="margin-top:70px;">
+  <h1>CSS Framework</h1>
+  <p class="lead">Style your websites professionally with Cascading Style Sheets</p>
+</div>
+
+<!-- Content -->
+<div class="container my-5">
+  <div class="content-box">
+    <h2>What is CSS?</h2>
+    <p>
+      CSS (Cascading Style Sheets) is used to style HTML elements. 
+      It allows developers to control layout, fonts, colors, spacing, and responsiveness for modern websites.
+    </p>
+  </div>
+
+  <div class="content-box">
+    <h2>Why Use CSS?</h2>
+    <ul>
+      <li>✅ Enhance website design and user experience</li>
+      <li>✅ Make websites responsive for all devices</li>
+      <li>✅ Separate content from design for better maintenance</li>
+      <li>✅ Reuse styles across multiple pages efficiently</li>
+    </ul>
+  </div>
+
+  <div class="content-box">
+    <h2>Types of CSS</h2>
+    <ol>
+      <li><b>Inline CSS:</b> Applied directly inside HTML elements.</li>
+      <li><b>Internal CSS:</b> Written in a &lt;style&gt; tag in the HTML head.</li>
+      <li><b>External CSS:</b> Linked as a separate .css file (best practice).</li>
+    </ol>
+  </div>
+
+  <div class="content-box">
+    <h2>Example CSS Code</h2>
+    <pre class="bg-dark text-light p-3 rounded">
+h1 {
+  color: white;
+  background-color: #667eea;
+  text-align: center;
+  font-family: Verdana, sans-serif;
+}
+    </pre>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="container-fluid text-light">
+    <div class="row text-center d-flex justify-content-center pt-5 mb-3">
+      <div class="col-md-2 mb-3"><h6><a href="index.html">Home</a></h6></div>
+      <div class="col-md-2 mb-3"><h6><a href="fullstack.html">Full Stack</a></h6></div>
+      <div class="col-md-2 mb-3"><h6><a href="css.html">CSS</a></h6></div>
+      <div class="col-md-2 mb-3"><h6><a href="bs.html">Bootstrap</a></h6></div>
+      <div class="col-md-2 mb-3"><h6><a href="js.html">Javascript</a></h6></div>
+    </div>
+    <hr style="margin:0 15%;">
+    <div class="row text-center justify-content-center mb-4">
+      <div class="col-md-8 col-12 mt-5">
+        <p>All &copy; rights reserved @ 2025</p>
+      </div>
+    </div>
+    <div class="row pb-3 text-center">
+      <div class="col-md-12">
+        <a href="#"><i class="fab fa-facebook-f fa-lg mx-2"></i></a>
+        <a href="#"><i class="fab fa-twitter fa-lg mx-2"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in fa-lg mx-2"></i></a>
+        <a href="#"><i class="fab fa-instagram fa-lg mx-2"></i></a>
+        <a href="https://wa.me/9779846164663"><i class="fab fa-whatsapp fa-lg mx-2"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="text-center py-3">Powered By: <a href="#">Rhythm</a></div>
+</footer>
+
+<!-- Scroll to Top -->
+<div class="top-move d-none" id="move-top">
+  <a href="#"><i class="fa fa-angle-up"></i></a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+window.addEventListener("scroll", function(){
+  document.getElementById("move-top").classList.toggle("d-none", window.scrollY <= 150);
+});
+</script>
+
+</body>
+</html>

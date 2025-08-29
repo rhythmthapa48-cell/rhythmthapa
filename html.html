@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="Learn HTML structure, elements, and best practices for building web pages."/>
+  <meta name="keywords" content="HTML, Web Development, Full Stack, Frontend, Website Structure">
+  <meta name="author" content="RHythm Thapa">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="shortcut icon" href="assets/images/favicon.PNG" type="image/x-icon">
+  <title>HTML - Portfolio</title>
+
+  <style>
+    body { font-family: 'Poppins', sans-serif; background: #f9fafc; color: #333; }
+
+    /* Navbar */
+    .navbar { background: linear-gradient(45deg, #1e3c72, #2a5298); }
+    .nav-link { color: #fff !important; }
+    .nav-link.active { font-weight: bold; }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #fff;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero-section h1 { font-size: 3rem; font-weight: 700; }
+
+    /* Content Boxes */
+    .content-box {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      padding: 30px;
+      margin-bottom: 40px;
+    }
+
+    /* Footer */
+    footer { background: #1e1e2f; color: #ddd; padding-top: 30px; }
+    footer a { color: #ffd369; text-decoration: none; }
+    footer a:hover { color: #fff; }
+
+    /* Scroll to top */
+    .top-move {
+      position: fixed;
+      right: 20px;
+      bottom: 40px;
+      background: linear-gradient(45deg, #ff5f6d, #ffc371);
+      padding: 10px;
+      border-radius: 50%;
+      z-index: 100;
+    }
+    .top-move a { color: white; font-size: 1.8rem; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+  <div class="container-fluid">
+    <a class="navbar-brand fs-4 fw-bold" href="#">
+      <img src="assets/images/logo.PNG" alt="" width="60" class="rounded-3 me-2">Portfolio
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link active" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="js.html">Javascript</a></li>
+        <li class="nav-item"><a class="nav-link" href="bs.html">Bootstrap</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero-section" style="margin-top:70px;">
+  <h1>HTML Basics</h1>
+  <p class="lead">Learn how to structure web pages with HTML and understand elements, tags, and best practices.</p>
+</div>
+
+<!-- Content -->
+<div class="container my-5">
+  <div class="content-box">
+    <h2>What is HTML?</h2>
+    <p>
+      HTML (HyperText Markup Language) is the standard language for creating web pages and web applications.
+      It provides the structure of a website using elements and tags.
+    </p>
+  </div>
+
+  <div class="content-box">
+    <h2>Basic HTML Structure</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello World&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </div>
+
+  <div class="content-box">
+    <h2>Common HTML Elements</h2>
+    <ul>
+      <li>✅ Headings: &lt;h1&gt; to &lt;h6&gt;</li>
+      <li>✅ Paragraphs: &lt;p&gt;</li>
+      <li>✅ Links: &lt;a&gt;</li>
+      <li>✅ Images: &lt;img&gt;</li>
+      <li>✅ Lists: &lt;ul&gt; / &lt;ol&gt;</li>
+      <li>✅ Forms: &lt;form&gt; and input elements</li>
+    </ul>
+  </div>
+
+  <div class="content-box">
+    <h2>Why Learn HTML?</h2>
+    <p>
+      HTML is the foundation of web development. Knowing HTML is essential to create websites,
+      integrate CSS for styling, and JavaScript for interactivity.
+    </p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="container-fluid text-light">
+    <div class="row text-center d-flex justify-content-center pt-5 mb-3">
+      <div class="col-md-2 mb-3"><h6><a href="index.html">Home</a></h6></div>
+      <div class="col-md-2 mb-3"><h6><a href="fullstack.html">Full Stack</a></h6></div>
+      <div class="col-md-2 mb-3"><h6><a href="css.html">CSS</a></h6></div>
+      <div class="col-md-2 mb-3"><h6><a href="bs.html">Bootstrap</a></h6></div>
+      <div class="col-md-2 mb-3"><h6><a href="js.html">Javascript</a></h6></div>
+    </div>
+    <hr style="margin:0 15%;">
+    <div class="row text-center justify-content-center mb-4">
+      <div class="col-md-8 col-12 mt-5">
+        <p>All &copy; rights reserved @ 2025</p>
+      </div>
+    </div>
+    <div class="row pb-3 text-center">
+      <div class="col-md-12">
+        <a href="#"><i class="fab fa-facebook-f fa-lg mx-2"></i></a>
+        <a href="#"><i class="fab fa-twitter fa-lg mx-2"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in fa-lg mx-2"></i></a>
+        <a href="#"><i class="fab fa-instagram fa-lg mx-2"></i></a>
+        <a href="https://wa.me/9779846164663"><i class="fab fa-whatsapp fa-lg mx-2"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="text-center py-3">Powered By: <a href="#">Rhythm</a></div>
+</footer>
+
+<!-- Scroll to Top -->
+<div class="top-move d-none" id="move-top">
+  <a href="#"><i class="fa fa-angle-up"></i></a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+window.addEventListener("scroll", function(){
+  document.getElementById("move-top").classList.toggle("d-none", window.scrollY <= 150);
+});
+</script>
+
+</body>
+</html>
